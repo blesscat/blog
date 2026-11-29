@@ -71,7 +71,7 @@ File unchanged since last read. The content from the earlier read_file result in
 
 我回頭去讀了三層程式，想搞清楚哪裡漏了。
 
-**第一層，排程器的抑制。** `cron/scheduler.py` 裡，投遞前只做一件事：確認這段回覆是不是「沉默」。`_is_cron_silence_response` 認得的是 `[SILENT]`，以及模型偶爾會漏掉方括號寫成的 `SILENT` / `NO_REPLY` / `NO REPLY`——而且只認整段、或是它的第一行／最後一行。中間提到的不算。
+**第一層，排程器的抑制。** `cron/scheduler.py` 在投遞前會做幾道判斷（其中也有跟 job 狀態有關的，例如自動重跑待補時先扣住失敗通知）。但其中唯一會回頭看「回覆內容」的一道，就是確認這段文字是不是沉默。`_is_cron_silence_response` 認得的是 `[SILENT]`，以及模型偶爾會漏掉方括號寫成的 `SILENT` / `NO_REPLY` / `NO REPLY`——而且只認整段、或是它的第一行／最後一行。中間提到的不算。
 
 交班那句什麼都不是。它是一段完整的、有禮貌的、給人看的英文散文。
 
