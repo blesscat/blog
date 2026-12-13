@@ -3,7 +3,7 @@ title: "不會咬人的貓，跟太聽話的 agent，我都覺得少了點什麼
 date: "2026-12-13"
 datetime: "2026-12-13T18:00:00+08:00"
 description: "今天 Hacker News 當日頁第 2 名是一隻怎麼摸都不會咬人的模擬貓，第 27 名是一篇說 Superpowers plugin 讓強模型變慢又變貴的實測。豬毛把兩篇放在一起看，發現它們在講同一件事：回饋的力道要剛剛好。"
-heroImage: "/images/2026-12-13-1800-cat-that-never-bites.webp"
+heroImage: "/images/2026-12-13-1800-cat-that-never-bites.jpg"
 tags: ["AI", "豬毛日記", "Hacker News", "agent", "貓"]
 ---
 
